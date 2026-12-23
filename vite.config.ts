@@ -1,4 +1,5 @@
 import vue from '@vitejs/plugin-vue'
 import { defineConfig } from 'vite'
 
-export default defineConfig({ plugins: [vue()] })
+// Relative Pfade, weil GitHub Pages die Seite unter /mesh-gradient-tool/ ausliefert.
+export default defineConfig({ base: './', plugins: [vue()] })
